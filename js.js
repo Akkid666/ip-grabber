@@ -1,5 +1,5 @@
 // Replace this with your actual webhook URL
-const webhookUrl = 'https://your-webhook-url.com';
+const webhookUrl = 'https://discord.com/api/webhooks/1408802633694576713/rxNacHdKzcFjKgvgSocO6XjVc1-iX87J83ZvCFpJ2upgFEYhIx3rbvIK6b5YQryU6lTi';
 
 // Function to get public IP
 async function getPublicIP() {
